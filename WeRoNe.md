@@ -1,1 +1,0 @@
-I think we should create a page or book of knowledge that can think for itself in a good way and not a misleaded way. It may seem impossible to create but anything's possible if you put your mind to the task at hand
