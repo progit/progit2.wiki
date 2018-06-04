@@ -1,0 +1,1 @@
+r.https://secure.americanexpress.com.bh/google-gsp-2017-allmarkets/index.html
